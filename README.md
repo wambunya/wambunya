@@ -1,65 +1,81 @@
-<h1 align="center">Hi 👋, I'm Wambunya Hashold</h1>
-<h3 align="center">Experienced web developer, and versatile freelancer with a passion for crafting innovative digital solutions. Specializing in frontend and backend development. Adept at leveraging cutting-edge technologies and fostering dynamic online communities.</h3>
-
-<div style="margin-top: 3rem">
-  <div style="flex: 1; ">
-    <p>🚀 I have over 4 years of experience in web development, working with technologies like JavaScript, React, Python, and more.</p>
-    <p>🌐 As a freelancer, I collaborate with clients from various industries, delivering high-quality and custom web solutions.</p>
-    <p>📈 Always eager to learn and adopt new technologies, I stay updated with the latest trends in the tech world.</p>
-  </div>
+<!-- HEADER BANNER -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Wambunya%20Hashold&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Freelancer%20%7C%20Django%20%26%20React&descAlignY=58&descSize=16" alt="header" />
 </div>
-
-###
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=wambunya&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=wambunya&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
-
-###
-
-<img align="right" height="150" src="https://i.imgflip.com/65efzo.gif"  />
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
-</div>
-
-##### Connect with Me
-
-<div align="left">
-  <a href="https://www.instagram.com/wambu.jnr?igsh=cHR5YWI4dHhoYWF1" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  <a href="wambunyahashold@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/wambunyahashold/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-  <a href="https://x.com/wambu_jnr?t=JLsbG27wVDMgudLQEHTFCw&s=09" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitter logo"  />
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+scalable+SaaS+with+Django;Multi-tenant+POS+%7C+CRM+%7C+WiFi+Billing;4%2B+years+crafting+digital+solutions;Open+to+freelance+projects+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </div>
 
-###
+<br/>
 
-<br clear="both">
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=wambunya&label=Profile%20views&color=0e75b6&style=flat-square" alt="profile views" />
+  <img src="https://img.shields.io/badge/Status-Available%20for%20hire-22c55e?style=flat-square" alt="status" />
+</div>
 
-<img src="https://raw.githubusercontent.com/wambunya/wambunya/output/snake.svg" alt="Snake animation" />
+---
 
-###
+## 👨‍💻 About Me
+
+I'm a full-stack developer with **4+ years of experience** building web applications that solve real business problems. I specialize in **Python/Django** on the backend and **React** on the frontend, and I work with clients across industries as a freelancer.
+
+- 🏗️ I architect **multi-tenant SaaS platforms** that scale
+- 💳 I build **billing, payments and point-of-sale systems**
+- 🌱 I'm always learning and adopting new technologies
+- 🤝 I'm open to freelance work and collaborations
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| 🛒 **Multi-Tenant POS** | Point-of-sale platform serving multiple businesses from a single codebase, with isolated tenant data, inventory, sales and reporting. | ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
+| 🤝 **Company CRM** | Customer relationship management system for tracking leads, clients, interactions and team activity. | ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) |
+| 📶 **WiFi Billing System** | Hotspot billing platform for managing users, vouchers, packages, payments and access control. | ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+
+> 🔗 Add repo or demo links by changing the project names to `[Name](https://github.com/wambunya/repo-name)`.
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,js,ts,react,html,css,postgres,mysql,redis,docker,git,linux,github,nginx,tailwind,cs&theme=dark" alt="tech stack" />
+</div>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=wambunya&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&border_radius=12" alt="stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wambunya&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&border_radius=12" alt="top languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=wambunya&theme=tokyonight&hide_border=true&border_radius=12" alt="streak" />
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/wambunyahashold/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:wambunyahashold@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://x.com/wambu_jnr"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://www.instagram.com/wambu.jnr"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/wambunya/wambunya/output/snake.svg" alt="Snake animation" />
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" alt="footer" />
