@@ -33,11 +33,10 @@ I'm a full-stack developer with **4+ years of experience** building web applicat
 
 | Project | Description | Stack |
 |---|---|---|
-| 🛒 **Multi-Tenant POS** | Point-of-sale platform serving multiple businesses from a single codebase, with isolated tenant data, inventory, sales and reporting. | ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
-| 🤝 **Company CRM** | Customer relationship management system for tracking leads, clients, interactions and team activity. | ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) |
-| 📶 **WiFi Billing System** | Hotspot billing platform for managing users, vouchers, packages, payments and access control. | ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| 🛒 **Multi-Tenant POS** (https://digipoint.co.ke/) | Point-of-sale platform serving multiple businesses from a single codebase, with isolated tenant data, inventory, sales and reporting. | ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
+| 🤝 **Company CRM** (https://digicore.digitaldoctorsltd.co.ke/) | Customer relationship management system for tracking leads, clients, interactions and team activity. | ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) |
+| 📶 **WiFi Billing System** (https://digiwave.digitaldoctorsltd.co.ke/) | Hotspot billing platform for managing users, vouchers, packages, payments and access control. | ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
 
-> 🔗 Add repo or demo links by changing the project names to `[Name](https://github.com/wambunya/repo-name)`.
 
 ---
 
